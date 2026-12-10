@@ -1,0 +1,20 @@
+{
+  "groupings": [
+    {
+      "title": "Start here",
+      "description": "Generate or edit images, video, music and speech with EvoLink through MCP or the CLI.",
+      "skills": ["evolink"]
+    },
+    {
+      "title": "Workflows",
+      "description": "Finished deliverables in a few guided steps.",
+      "skills": ["evolink-web-game-assets", "evolink-ad-rebuild", "evolink-ad-refresh"]
+    },
+    {
+      "title": "Models",
+      "description": "Model-specific guidance; parameters always come from the live catalog.",
+      "skills": ["evolink-nano-banana-3"]
+    }
+  ],
+  "notGrouped": "bottom"
+}

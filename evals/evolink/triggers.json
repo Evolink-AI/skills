@@ -1,0 +1,23 @@
+{
+  "skill": "evolink",
+  "cases": [
+    {"id": "p01", "split": "train", "should_trigger": true, "query": "Make a 10-second video of a coffee mug slowly rotating on a wooden table."},
+    {"id": "p02", "split": "train", "should_trigger": true, "query": "Generate three logo images for my bakery called Crumb & Co."},
+    {"id": "p03", "split": "train", "should_trigger": true, "query": "Turn this paragraph into a calm female voiceover I can use as a podcast intro."},
+    {"id": "p04", "split": "train", "should_trigger": true, "query": "Which EvoLink model is best for anime-style character illustrations?"},
+    {"id": "p05", "split": "train", "should_trigger": true, "query": "Make a 30-second upbeat instrumental track for my travel vlog."},
+    {"id": "p06", "split": "holdout", "should_trigger": true, "query": "Can you check my EvoLink balance and show my last few tasks?"},
+    {"id": "p07", "split": "holdout", "should_trigger": true, "query": "Animate this product photo into a 5-second video where the camera slowly pushes in."},
+    {"id": "p08", "split": "holdout", "should_trigger": true, "query": "Change the background of this portrait photo to a sunset beach."},
+    {"id": "p09", "split": "holdout", "should_trigger": true, "query": "I need a song with vocals about a summer road trip, around two minutes long."},
+    {"id": "n01", "split": "train", "should_trigger": false, "expected_skill": "evolink-ad-refresh", "query": "Give my existing 20-second ad three new opening hooks and keep the rest of the footage."},
+    {"id": "n02", "split": "train", "should_trigger": false, "expected_skill": "evolink-web-game-assets", "query": "I need 12 matching transparent PNG icons for my game's inventory screen."},
+    {"id": "n03", "split": "train", "should_trigger": false, "expected_skill": "evolink-nano-banana-3", "query": "Use Nano Banana 3 to make an 8K poster of a mountain range."},
+    {"id": "n04", "split": "train", "should_trigger": false, "expected_skill": "evolink-ad-rebuild", "query": "Here's a competitor's TikTok ad; rebuild it with my product and my own creator."},
+    {"id": "n05", "split": "train", "should_trigger": false, "expected_skill": "none", "query": "Describe what happens in this video and list the people who appear in it."},
+    {"id": "n06", "split": "holdout", "should_trigger": false, "expected_skill": "none", "query": "Fix the CSS so the hero image scales properly on mobile."},
+    {"id": "n07", "split": "holdout", "should_trigger": false, "expected_skill": "none", "query": "Generate this image with my company's own internal image service, not EvoLink."},
+    {"id": "n08", "split": "holdout", "should_trigger": false, "expected_skill": "none", "query": "Trim the first three seconds off this clip and export it as an MP4 with ffmpeg."},
+    {"id": "n09", "split": "holdout", "should_trigger": false, "expected_skill": "evolink-web-game-assets", "query": "Make a sprite sheet of a walking cat with a transparent background for my Phaser game."}
+  ]
+}

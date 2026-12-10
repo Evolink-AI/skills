@@ -1,0 +1,23 @@
+{
+  "skill": "evolink-ad-rebuild",
+  "cases": [
+    {"id": "p01", "split": "train", "should_trigger": true, "query": "Remake this viral TikTok ad for my skincare serum with my own creator."},
+    {"id": "p02", "split": "train", "should_trigger": true, "query": "Here's a competitor's 25-second ad. Rebuild it for our water bottle with the same hook and pacing."},
+    {"id": "p03", "split": "train", "should_trigger": true, "query": "Copy the structure of this UGC ad, but with our protein bar and a new presenter."},
+    {"id": "p04", "split": "train", "should_trigger": true, "query": "I want our own version of this trending try-on video ad for my sneaker brand."},
+    {"id": "p05", "split": "train", "should_trigger": true, "query": "Use this reference ad's rhythm and shots to make a product demo ad for our blender."},
+    {"id": "p06", "split": "holdout", "should_trigger": true, "query": "Recreate this ad's hook and scene order with my headphones and a fictional creator."},
+    {"id": "p07", "split": "holdout", "should_trigger": true, "query": "Turn this competitor's unboxing ad into our own ad for a smartwatch."},
+    {"id": "p08", "split": "holdout", "should_trigger": true, "query": "This reference ad performs really well; make the same kind of ad for our scented candle."},
+    {"id": "p09", "split": "holdout", "should_trigger": true, "query": "Rebuild this 20-second Instagram ad for my coffee brand, with a Spanish voiceover."},
+    {"id": "n01", "split": "train", "should_trigger": false, "expected_skill": "evolink-ad-refresh", "query": "Add a new 3-second hook to the start of my own product ad and keep the rest."},
+    {"id": "n02", "split": "train", "should_trigger": false, "expected_skill": "none", "query": "Break down why this ad works, shot by shot, but don't make anything."},
+    {"id": "n03", "split": "train", "should_trigger": false, "expected_skill": "evolink", "query": "Generate a product photo of my serum on a marble table."},
+    {"id": "n04", "split": "train", "should_trigger": false, "expected_skill": "evolink-ad-refresh", "query": "Make three new openings and a new end card for the ad we already run."},
+    {"id": "n05", "split": "train", "should_trigger": false, "expected_skill": "evolink-web-game-assets", "query": "Create a set of transparent product stickers for our website."},
+    {"id": "n06", "split": "holdout", "should_trigger": false, "expected_skill": "none", "query": "Write a script for a 30-second ad about our water bottle, as text only."},
+    {"id": "n07", "split": "holdout", "should_trigger": false, "expected_skill": "evolink", "query": "Make a brand-new 10-second product video of our blender from scratch."},
+    {"id": "n08", "split": "holdout", "should_trigger": false, "expected_skill": "evolink-ad-refresh", "query": "Swap the opening of my ad for a punchier hook, in two versions."},
+    {"id": "n09", "split": "holdout", "should_trigger": false, "expected_skill": "none", "query": "Download this competitor's ad and save it to my desktop."}
+  ]
+}

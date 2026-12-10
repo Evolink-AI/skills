@@ -1,0 +1,23 @@
+{
+  "skill": "evolink-nano-banana-3",
+  "cases": [
+    {"id": "p01", "split": "train", "should_trigger": true, "query": "Generate a poster with Nano Banana 3 at 8K."},
+    {"id": "p02", "split": "train", "should_trigger": true, "query": "Use NB3 to turn this logo idea into a layered, editable SVG."},
+    {"id": "p03", "split": "train", "should_trigger": true, "query": "Upscale this photo to 8K."},
+    {"id": "p04", "split": "train", "should_trigger": true, "query": "With gemini-nano-banana-3, make a transparent PNG of a robot mascot."},
+    {"id": "p05", "split": "train", "should_trigger": true, "query": "Make an 8K product shot of a perfume bottle on black velvet."},
+    {"id": "p06", "split": "holdout", "should_trigger": true, "query": "Use Nano Banana 3 to replace just the sky in this photo with a mask."},
+    {"id": "p07", "split": "holdout", "should_trigger": true, "query": "I need a layered SVG illustration of a city skyline with editable text."},
+    {"id": "p08", "split": "holdout", "should_trigger": true, "query": "Enlarge these three old photos to 8K with NB3."},
+    {"id": "p09", "split": "holdout", "should_trigger": true, "query": "Try Google's new Nano Banana 3 on this prompt: a fox in a snowy forest."},
+    {"id": "n01", "split": "train", "should_trigger": false, "expected_skill": "evolink", "query": "Use Nano Banana 2 for a quick sketch of a cat."},
+    {"id": "n02", "split": "train", "should_trigger": false, "expected_skill": "evolink-web-game-assets", "query": "Make a set of transparent PNG coins for my game."},
+    {"id": "n03", "split": "train", "should_trigger": false, "expected_skill": "evolink", "query": "Generate a photo of a mountain lake at sunrise."},
+    {"id": "n04", "split": "train", "should_trigger": false, "expected_skill": "evolink", "query": "Use Nano Banana 3 to make a video of a dancing robot."},
+    {"id": "n05", "split": "train", "should_trigger": false, "expected_skill": "evolink", "query": "Make a 4K wallpaper of a beach at night."},
+    {"id": "n06", "split": "holdout", "should_trigger": false, "expected_skill": "evolink-web-game-assets", "query": "Create 15 matching SVG UI icons for my web app."},
+    {"id": "n07", "split": "holdout", "should_trigger": false, "expected_skill": "evolink-ad-rebuild", "query": "Remake this competitor's ad with our product and our own creator."},
+    {"id": "n08", "split": "holdout", "should_trigger": false, "expected_skill": "evolink", "query": "Upscale this image to 2K."},
+    {"id": "n09", "split": "holdout", "should_trigger": false, "expected_skill": "none", "query": "Describe the objects in this image."}
+  ]
+}

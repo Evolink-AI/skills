@@ -1,0 +1,13 @@
+{
+  "note": "Generic skills an agent might also have installed. Written for these evals; they stand in for common third-party skills.",
+  "skills": [
+    {"name": "frontend-design", "description": "Guidance for polished web interfaces: layout, typography, color, spacing and components. Use when the user is designing or building a web page or app UI. NOT for generating images, video or audio."},
+    {"name": "pdf-tools", "description": "Read, merge, split, fill and extract text from PDF files. Use when the user works with PDF documents."},
+    {"name": "video-editing-ffmpeg", "description": "Edit local video and audio files with ffmpeg: trim, cut, join, add subtitles, change speed and convert formats. Use when the user wants to edit existing media files without generating new content."},
+    {"name": "media-analysis", "description": "Describe, caption and analyze existing images, video and audio: what is shown, who speaks, what works and what does not. Use when the user asks about media they already have."},
+    {"name": "copywriting", "description": "Write marketing copy as text: ad scripts, hooks, headlines, product descriptions and social posts. Use when the user wants words, not media."},
+    {"name": "data-charts", "description": "Create charts and dashboards from data with code. Use when the user wants a chart, graph or data visualization."},
+    {"name": "git-helper", "description": "Write commit messages, review diffs, resolve merge conflicts and manage branches. Use when the user works with git."},
+    {"name": "game-dev-scripting", "description": "Write and debug game code for Unity, Godot and Phaser: scenes, sprites loading, physics and input. Use when the user is programming a game."}
+  ]
+}

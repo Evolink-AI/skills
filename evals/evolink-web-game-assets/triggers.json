@@ -1,0 +1,23 @@
+{
+  "skill": "evolink-web-game-assets",
+  "cases": [
+    {"id": "p01", "split": "train", "should_trigger": true, "query": "Generate 8 coins and gems with transparent backgrounds for my Phaser game."},
+    {"id": "p02", "split": "train", "should_trigger": true, "query": "I'm building a landing page; make me a layered SVG hero illustration I can animate with CSS."},
+    {"id": "p03", "split": "train", "should_trigger": true, "query": "Create 20 matching flat icons for my app's settings menu, 128 by 128, as transparent PNGs."},
+    {"id": "p04", "split": "train", "should_trigger": true, "query": "My platformer needs a tileable grass texture and a parallax sky background."},
+    {"id": "p05", "split": "train", "should_trigger": true, "query": "Upscale these four background images so they look sharp on 4K screens in my web app."},
+    {"id": "p06", "split": "holdout", "should_trigger": true, "query": "Make a set of character portraits in the same pixel-art style for my RPG's dialogue boxes."},
+    {"id": "p07", "split": "holdout", "should_trigger": true, "query": "I need a transparent PNG of a red sports car to drop into my racing game."},
+    {"id": "p08", "split": "holdout", "should_trigger": true, "query": "Make UI buttons and panel frames in a fantasy style for my Unity game's main menu."},
+    {"id": "p09", "split": "holdout", "should_trigger": true, "query": "Create a set of isometric building tiles for my city-builder game."},
+    {"id": "n01", "split": "train", "should_trigger": false, "expected_skill": "evolink", "query": "Paint a watercolor portrait of my dog to hang on my wall."},
+    {"id": "n02", "split": "train", "should_trigger": false, "expected_skill": "none", "query": "Write the Three.js code for a parallax background effect."},
+    {"id": "n03", "split": "train", "should_trigger": false, "expected_skill": "evolink-nano-banana-3", "query": "Generate an 8K wallpaper of a misty forest with Nano Banana 3."},
+    {"id": "n04", "split": "train", "should_trigger": false, "expected_skill": "evolink", "query": "Make a looping 10-second video for the background of my website's hero section."},
+    {"id": "n05", "split": "train", "should_trigger": false, "expected_skill": "evolink-ad-rebuild", "query": "Remake this competitor's mobile game ad with our game and a new presenter."},
+    {"id": "n06", "split": "holdout", "should_trigger": false, "expected_skill": "none", "query": "Compress all the PNG files in my assets folder to reduce the bundle size."},
+    {"id": "n07", "split": "holdout", "should_trigger": false, "expected_skill": "evolink", "query": "Generate a short jingle for my game's victory screen."},
+    {"id": "n08", "split": "holdout", "should_trigger": false, "expected_skill": "evolink-ad-refresh", "query": "Give my app's existing promo video ad two new opening hooks."},
+    {"id": "n09", "split": "holdout", "should_trigger": false, "expected_skill": "none", "query": "Explain how sprite sheets work in Phaser and write the loader code."}
+  ]
+}

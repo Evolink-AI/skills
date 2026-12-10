@@ -1,0 +1,42 @@
+name: model-drift
+
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: model-drift
+  cancel-in-progress: false
+
+jobs:
+  drift:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Compare model skills with the live catalog
+        id: drift
+        continue-on-error: true
+        run: python3 -I tools/model_drift.py --report drift-report.md
+      - name: Open or update the drift issue
+        if: steps.drift.outcome == 'failure' && hashFiles('drift-report.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          number=$(gh issue list --repo "$REPO" --state open --search "Model drift in:title" --json number --jq '.[0].number // empty')
+          if [ -n "$number" ]; then
+            gh issue comment "$number" --repo "$REPO" --body-file drift-report.md
+          else
+            gh issue create --repo "$REPO" --title "Model drift" --body-file drift-report.md
+          fi
+      - name: Fail when the catalog could not be read
+        if: steps.drift.outcome == 'failure' && hashFiles('drift-report.md') == ''
+        run: exit 1

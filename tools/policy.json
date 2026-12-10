@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "notes": "Rules used by tools/validate_skills.py and tools/model_drift.py. Skill checks read only skills/; the docs check reads only README.md and INSTALL_FOR_AGENTS.md.",
+  "skills": {
+    "core": ["evolink"],
+    "scenario": ["evolink-web-game-assets", "evolink-ad-rebuild", "evolink-ad-refresh"],
+    "model": {
+      "evolink-nano-banana-3": {"family_prefix": "gemini-nano-banana-3"}
+    }
+  },
+  "non_skill_tokens": ["evolink-ai", "evolink-ai-music"],
+  "routing_pairs": [["evolink-ad-rebuild", "evolink-ad-refresh"]],
+  "handoff_heading": "## Hand-offs",
+  "shared_files": {
+    "canonical_skill": "evolink",
+    "files": {
+      "references/setup.md": ["evolink-web-game-assets", "evolink-nano-banana-3"],
+      "references/cost-and-approval.md": ["evolink-web-game-assets", "evolink-nano-banana-3"]
+    }
+  },
+  "workflow_steps": {
+    "evolink-ad-rebuild": [
+      "0. Check inputs and confirm the cost",
+      "1. Read the reference",
+      "2. Write the target",
+      "3. Plan the whole ad",
+      "4. Build and check all keyframes",
+      "5. Build the complete video input",
+      "6. Generate and check",
+      "7. Deliver"
+    ]
+  },
+  "money": {
+    "terms_regex": "\\b(credits?|balances?|charg(?:e|es|ed|ing)|costs?|costly|prices?|priced|pricing|spend(?:s|ing)?|spent|budgets?|bills?|billed|billing|refund(?:s|ed|ing)?|reserv(?:e|ed|es|ing|ation|ations)|top-?ups?|invoices?|usd|payments?|pay|pays|paying)\\b",
+    "cost_file_regex": "^references/cost[^/]*\\.md$",
+    "allowed_phrases": {
+      "*": ["account balance"],
+      "evolink-ad-rebuild/SKILL.md": [
+        "0. Check inputs and confirm the cost",
+        "Do not invent logos, prices, statistics or product claims."
+      ]
+    }
+  },
+  "price_number_regexes": [
+    "\\$\\s?\\d",
+    "\\b\\d+(?:[.,]\\d+)?\\s*(?:credits|usd)\\b",
+    "\\busd\\s?\\d",
+    "[¥€£]\\s?\\d"
+  ],
+  "cjk_regex": "[\\u3000-\\u303f\\u3400-\\u4dbf\\u4e00-\\u9fff\\uf900-\\ufaff\\uff00-\\uffef]",
+  "cjk_allowed": ["广告复刻"],
+  "blocked": [
+    {"regex": "EVOLINK_API_KEY\\s*=|export\\s+EVOLINK_API_KEY", "reason": "never handle an API key in commands"}
+  ],
+  "key_request_regex": "\\b(paste|send|share|give|provide|enter|type)\\b[^.\\n]{0,40}\\b(api[ _-]?keys?|tokens?|passwords?|secrets?)\\b|\\bask\\b[^.\\n]{0,30}\\bfor\\b[^.\\n]{0,20}\\b(api[ _-]?keys?|tokens?|passwords?)\\b",
+  "negation_regex": "\\b(never|not|don't|do not|no)\\b",
+  "family_warn": ["Seedance", "Kling", "Veo", "Sora", "GPT Image", "Seedream", "Midjourney", "Hailuo", "MiniMax", "Wan 2", "Wan 3", "Flux", "Imagen", "Runway", "Nano Banana 2", "OmniHuman"],
+  "header_regex": "\\b(User-Agent|Authorization|Idempotency-Key|Content-Type|Content-Length|X-[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*)\\b",
+  "network_file": "references/network-and-privacy.md",
+  "docs": {
+    "files": ["README.md", "INSTALL_FOR_AGENTS.md"],
+    "must_contain": ["DISABLE_TELEMETRY", "skills.sh"]
+  },
+  "catalog_url": "https://api.evolink.ai/v1/catalog/models",
+  "user_agent": "EvoLinkSkillsCI/1.0 (+https://github.com/Evolink-AI/skills)"
+}

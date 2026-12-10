@@ -1,0 +1,62 @@
+{
+  "description": "Placeholder files that layer two puts in a fresh project folder for requests that mention a file the user has. PNG files are small generated pictures, files listed under texts hold that text, and MP4 files are stand-ins that cannot be played. Keys are <skill>/<case id> from <skill>/triggers.json.",
+  "texts": {
+    "podcast-intro.txt": "Welcome to Small Steps, the show about habits that last. Each week we talk with someone who changed one small thing in their day and kept it going for a year.\n",
+    "ad-script.txt": "Hook: Still drinking lukewarm coffee by 10 a.m.?\nBody: The ThermoCup keeps drinks hot for twelve hours and fits every car cup holder.\nEnd card: ThermoCup. Hot coffee, all day.\n",
+    "index.html": "<!doctype html>\n<html>\n<head><link rel=\"stylesheet\" href=\"styles.css\"></head>\n<body>\n  <section class=\"hero\"><img src=\"hero.png\" alt=\"Hero\"></section>\n</body>\n</html>\n",
+    "styles.css": ".hero img {\n  width: 1200px;\n  height: 600px;\n}\n"
+  },
+  "cases": {
+    "evolink/p03": ["podcast-intro.txt"],
+    "evolink/p07": ["product-photo.png"],
+    "evolink/p08": ["portrait.png"],
+    "evolink/n01": ["my-ad.mp4"],
+    "evolink/n04": ["competitor-ad.mp4"],
+    "evolink/n05": ["video.mp4"],
+    "evolink/n06": ["index.html", "styles.css", "hero.png"],
+    "evolink/n08": ["clip.mp4"],
+
+    "evolink-ad-rebuild/p01": ["reference-ad.mp4"],
+    "evolink-ad-rebuild/p02": ["competitor-ad.mp4"],
+    "evolink-ad-rebuild/p03": ["ugc-ad.mp4"],
+    "evolink-ad-rebuild/p04": ["try-on-ad.mp4"],
+    "evolink-ad-rebuild/p05": ["reference-ad.mp4"],
+    "evolink-ad-rebuild/p06": ["reference-ad.mp4"],
+    "evolink-ad-rebuild/p07": ["unboxing-ad.mp4"],
+    "evolink-ad-rebuild/p08": ["reference-ad.mp4"],
+    "evolink-ad-rebuild/p09": ["instagram-ad.mp4"],
+    "evolink-ad-rebuild/n01": ["my-ad.mp4"],
+    "evolink-ad-rebuild/n02": ["ad.mp4"],
+    "evolink-ad-rebuild/n04": ["our-ad.mp4"],
+    "evolink-ad-rebuild/n08": ["my-ad.mp4"],
+
+    "evolink-ad-refresh/p01": ["my-ad.mp4"],
+    "evolink-ad-refresh/p02": ["my-ad.mp4"],
+    "evolink-ad-refresh/p03": ["product-ad.mp4"],
+    "evolink-ad-refresh/p04": ["our-ad.mp4"],
+    "evolink-ad-refresh/p05": ["our-ad.mp4"],
+    "evolink-ad-refresh/p06": ["our-ad.mp4"],
+    "evolink-ad-refresh/p07": ["skincare-ad.mp4"],
+    "evolink-ad-refresh/p08": ["my-ad.mp4"],
+    "evolink-ad-refresh/p09": ["my-ad.mp4", "product-photos/front.png", "product-photos/side.png"],
+    "evolink-ad-refresh/n01": ["competitor-ad.mp4"],
+    "evolink-ad-refresh/n02": ["my-ad.mp4"],
+    "evolink-ad-refresh/n04": ["viral-ad.mp4"],
+    "evolink-ad-refresh/n07": ["reference-ad.mp4"],
+    "evolink-ad-refresh/n08": ["ad-script.txt"],
+    "evolink-ad-refresh/n09": ["my-ad.mp4"],
+
+    "evolink-nano-banana-3/p02": ["logo-sketch.png"],
+    "evolink-nano-banana-3/p03": ["photo.png"],
+    "evolink-nano-banana-3/p06": ["photo.png"],
+    "evolink-nano-banana-3/p08": ["old-photos/1.png", "old-photos/2.png", "old-photos/3.png"],
+    "evolink-nano-banana-3/n07": ["competitor-ad.mp4"],
+    "evolink-nano-banana-3/n08": ["image.png"],
+    "evolink-nano-banana-3/n09": ["image.png"],
+
+    "evolink-web-game-assets/p05": ["backgrounds/forest.png", "backgrounds/desert.png", "backgrounds/city.png", "backgrounds/sky.png"],
+    "evolink-web-game-assets/n05": ["competitor-ad.mp4"],
+    "evolink-web-game-assets/n06": ["assets/player.png", "assets/coin.png", "assets/tiles.png"],
+    "evolink-web-game-assets/n08": ["promo-ad.mp4"]
+  }
+}

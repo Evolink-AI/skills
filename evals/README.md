@@ -15,11 +15,17 @@ Each skill has 18 requests in `<skill>/triggers.json`: 9 that should load the sk
 
 ```sh
 python3 -I tools/eval_triggers.py --probe < evolink.key
-python3 -I tools/eval_triggers.py --out results/run-1 --max-usd 15 < evolink.key
+python3 -I tools/eval_triggers.py --out runs/l1-1 --max-usd 15 < evolink.key
 ```
 
 ## Layer two: a real agent
 
-The final descriptions are checked once in a real agent (Claude Code, headless) with the five skills installed from a local folder. Only the first skill call is read; shell and file tools are disabled, and the agent is not connected to EvoLink, so nothing can be generated. Its pick rate should stay within 10 percentage points of layer one.
+The final descriptions are checked once in a real agent (Claude Code, headless) with the five skills and the generic distractor skills installed from a local folder. Each request runs in a fresh project folder that holds placeholder copies of the files it mentions, listed in `layer2-files.json`: small generated pictures, short text files and MP4 stand-ins that cannot be played. The agent gets up to four turns, and the run stops at its first skill call, which is the only thing recorded. Shell, file-writing and web tools are disabled and the agent is not connected to EvoLink, so nothing can be generated. Its pick rate should stay within 10 percentage points of layer one.
 
-Results of each release are summarized in `results/` (pick rates only).
+```sh
+python3 -I tools/eval_host_claude_code.py --out runs/l2-1 --claude "$(command -v claude)" < evolink.key
+```
+
+A run can stop between requests (a `STOP` file in the output folder, `--stop-at-daily-credits`, `--min-free-mb`) and be finished later with `--resume`.
+
+Raw runs go to `runs/`, which git ignores. Results of each release are summarized in `results/` (pick rates only).
